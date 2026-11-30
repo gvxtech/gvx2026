@@ -134,7 +134,7 @@ export function ContactSection({
     }
 
     // GVX TECH WhatsApp number: international format, digits only
-    const whatsappNumber = '91XXXXXXXXXX';
+    const whatsappNumber = '918138837419';
 
     const whatsappMessage = `
 NEW PROJECT ENQUIRY - GVX TECH
