@@ -21,9 +21,19 @@ function injectProductionCsp(html: string): string {
   if (/http-equiv=["']Content-Security-Policy["']/i.test(html)) {
     return html;
   }
+
+  const cspTag = `<meta http-equiv="Content-Security-Policy" content="${PRODUCTION_CSP}" />`;
+
+  if (/<meta\s+name="referrer"[^>]*>/i.test(html)) {
+    return html.replace(
+      /<meta\s+name="referrer"[^>]*>/i,
+      (match) => `${match}\n    ${cspTag}`
+    );
+  }
+
   return html.replace(
-    /<meta\s+name="referrer"[^>]*>/i,
-    (match) => `${match}\n    <meta http-equiv="Content-Security-Policy" content="${PRODUCTION_CSP}" />`
+    /<\/head>/i,
+    `    ${cspTag}\n  </head>`
   );
 }
 
