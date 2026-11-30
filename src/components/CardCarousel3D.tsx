@@ -55,7 +55,7 @@ export function CardCarousel3D<T>({
   stageHeightClass = 'min-h-[420px] sm:min-h-[450px]',
   cardWidthClass = 'w-[min(74vw,310px)]',
   cardBaseWidthPx = 310,
-  autoPlayMs = 4600,
+  autoPlayMs = 2200,
   onActiveChange,
   renderCard,
 }: CardCarousel3DProps<T>) {
