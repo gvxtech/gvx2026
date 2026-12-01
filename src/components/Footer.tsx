@@ -130,74 +130,63 @@ export function Footer({ onNavigate }: FooterProps) {
           </p>
 
           <div className="flex items-center gap-2 text-[#3F4856] dark:text-[#CBD5E1]">
-            <a
-              href="https://www.linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GVX TECH on LinkedIn"
-              className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#0958D9] dark:hover:text-[#60A5FA] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
-            >
-              <svg
-                aria-hidden="true"
-                width="17"
-                height="17"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                <rect width="4" height="12" x="2" y="9" />
-                <circle cx="4" cy="4" r="2" />
-              </svg>
-            </a>
-            <a
-              href="https://x.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GVX TECH on X"
-              className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#1677FF] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
-            >
-              <svg
-                aria-hidden="true"
-                width="17"
-                height="17"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M4 4l16 16" />
-                <path d="M20 4L4 20" />
-              </svg>
-            </a>
-            <a
-              href="https://github.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GVX TECH on GitHub"
-              className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#1677FF] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
-            >
-              <svg
-                aria-hidden="true"
-                width="17"
-                height="17"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-                <path d="M9 18c-4.51 2-5-2-7-2" />
-              </svg>
-            </a>
-          </div>
+
+  {/* YouTube */}
+  <a
+    href="https://youtube.com/@gvx-tech?si=-TyyD5-u2ElpiIj8"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GVX TECH on YouTube"
+    className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#FF0000] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
+  >
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+    </svg>
+  </a>
+
+  {/* Instagram */}
+  <a
+    href="https://www.instagram.com/gvxtech?lqvp=dTVieHgyNXpjY3c4"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GVX TECH on Instagram"
+    className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#E1306C] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
+  >
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  </a>
+
+  {/* Facebook */}
+  <a
+    href="https://www.facebook.com/share/1Dw32KYoEW/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GVX TECH on Facebook"
+    className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#1877F2] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
+  >
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M24 12a12 12 0 1 0-13.875 11.85v-8.39H7.08V12h3.045V9.36c0-3.005 1.79-4.665 4.53-4.665 1.312 0 2.685.234 2.685.234v2.955h-1.512c-1.49 0-1.953.924-1.953 1.872V12h3.322l-.531 3.46h-2.791v8.39A12.002 12.002 0 0 0 24 12Z" />
+    </svg>
+  </a>
+
+  {/* LinkedIn */}
+  <a
+    href="https://www.linkedin.com/in/gvx-technologies-562062452?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GVX TECH on LinkedIn"
+    className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg hover:text-[#0A66C2] hover:bg-[#F5F7FA] dark:hover:bg-[#101521] transition-colors"
+  >
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM8.04 18.67H5.08V9.15h2.96v9.52ZM6.56 7.85a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.11 10.82h-2.96v-4.63c0-1.1-.02-2.51-1.53-2.51-1.53 0-1.77 1.2-1.77 2.43v4.71H9.45V9.15h2.84v1.3h.04c.4-.75 1.36-1.53 2.8-1.53 3 0 3.54 1.97 3.54 4.53v5.22Z" />
+    </svg>
+  </a>
+
+</div>
+
         </div>
       </div>
     </footer>
